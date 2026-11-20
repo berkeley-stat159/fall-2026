@@ -42,7 +42,6 @@ website:
           - readings/08-reading-theranos.qmd
           - readings/09-reading-legal-framework.qmd
           - readings/10-reading-scientific-code.qmd
-          - readings/11-reading-research-compendium.qmd
       - section: "HW"
         collapse: true
         contents:
