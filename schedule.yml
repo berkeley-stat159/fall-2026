@@ -382,17 +382,13 @@
         - type: "Lab"
           id: ""
           name: "Data Misc"
-          href: ""
+          href: "labs/lab12.pdf"
     - date: "Nov 18"
       items:
         - type: "No-Class"
           id: ""
           name: "Canceled Lecture"
           href: ""
-        - type: "Reading"
-          id: ""
-          name: "Rules for Better Figures (due 12/01)"
-          href: "readings/11-reading-better-figures.html"
     - date: "Nov 20"
       items:
         - type: "Lecture"
@@ -431,7 +427,7 @@
       items:
         - type: "Lecture"
           id: ""
-          name: "TBA"
+          name: "Project-3 workday"
           href: ""
     - date: "Dec 01"
       items:
@@ -443,7 +439,7 @@
       items:
         - type: "Lecture"
           id: ""
-          name: "TBA"
+          name: "Project-3 workday"
           href: ""
     - date: "Dec 04"
       items:
