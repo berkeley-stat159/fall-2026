@@ -235,11 +235,11 @@ feel free to take a look at the following projects from previous semesters.
 
 1) **Comparing the South Rimo Glacier in the Karakoram with two other "Surge Type" glaciers**
     + GitHub repo: <https://github.com/UCB-stat159-f26/final-group06>
-    + Website: <https://ucb-stat-159-f26.github.io/final-group06/>
+    + Website: <https://ucb-stat159-f26.github.io/final-group06/>
 
 2) **Food Inflation Analysis Project**
     + GitHub repo: <https://github.com/UCB-stat159-f26/final-group01>
-    + Website: <https://ucb-stat-159-f26.github.io/final-group01>
+    + Website: <https://ucb-stat159-f26.github.io/final-group01>
 
 3) **An Analysis on Animal Shelter Data from Sonoma County, CA**
     + GitHub repo: <https://github.com/UCB-stat-159-s23/project-Group12>
